@@ -1,0 +1,1 @@
+{"calls": {}, "effects": "仅计算输入的内容，不读写文件或联网。", "entry": "main.py:run", "id": "public_character_count", "profile": {"limits": "仅供日常估算", "purpose": "统计文字中的字符数，空格和换行也计入。", "verify": "对照示例结果"}, "protocol": "sn.python/1", "version": "1.0.0"}

@@ -1,0 +1,1 @@
+{"fields": [{"default": "SmartKnot 工具", "key": "content", "label": "文字", "widget": "text"}], "results": [{"key": "result", "label": "结果", "unit": "字符"}], "submit": "查看结果", "title": "文本字符统计"}

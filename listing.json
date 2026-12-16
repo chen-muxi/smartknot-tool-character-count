@@ -1,0 +1,1 @@
+{"author": "SmartKnot", "category": "text", "description": "统计文字中的字符数，空格和换行也计入。", "description_en": "Count characters in text, including spaces and line breaks.", "id": "character-count", "kind": "tools", "license": "MIT", "ref": "5d253f67155fd8f09f30296a304485dc10854c105ddbac00e62071fea613e41f", "title": "文本字符统计", "title_en": "Character counter", "version": "1.0.0"}
